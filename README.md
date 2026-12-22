@@ -18,3 +18,7 @@ Early Python scripts for learning AWS automation with boto3.
 ## Before you use it
 
 The scripts use region `ap-south-1`, create real AWS resources and may incur charges. They were not run for this summary.
+
+## License
+
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE). It excludes Anthropic, PBC, so it is not an OSI-approved open source license.
